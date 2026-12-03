@@ -1,6 +1,12 @@
 {
   "name": "pariter",
-  "owner": { "name": "Pariter", "email": "hello@pariter.ai" },
+  "owner": {
+    "name": "Pariter",
+    "email": "hello@pariter.ai"
+  },
+  "metadata": {
+    "description": "Pariter: your app's business rules, kept in the repo and checked when code changes."
+  },
   "plugins": [
     {
       "name": "pariter",
