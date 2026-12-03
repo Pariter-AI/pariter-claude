@@ -1,0 +1,11 @@
+{
+  "name": "pariter",
+  "owner": { "name": "Pariter", "email": "hello@pariter.ai" },
+  "plugins": [
+    {
+      "name": "pariter",
+      "source": "./",
+      "description": "Keeps your app's business rules in one plain rulebook and tells your coding agent when a change breaks one."
+    }
+  ]
+}

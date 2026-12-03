@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "pariter": { "type": "http", "url": "https://pariter.ai/api/connector" }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "pariter",
+  "displayName": "Pariter",
+  "version": "1.0.0",
+  "description": "Keeps your app's business rules in one plain rulebook and tells your coding agent when a change breaks one.",
+  "author": {
+    "name": "Pariter",
+    "email": "hello@pariter.ai",
+    "url": "https://pariter.ai"
+  },
+  "homepage": "https://pariter.ai/docs",
+  "license": "MIT",
+  "keywords": [
+    "business rules",
+    "code review",
+    "check push",
+    "regression",
+    "authorization",
+    "supabase",
+    "rls"
+  ],
+  "privacyPolicyUrl": "https://pariter.ai/privacy",
+  "icon": ".claude-plugin/icon.png"
+}
