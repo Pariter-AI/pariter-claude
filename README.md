@@ -1,8 +1,6 @@
 # Pariter for Claude
 
-Pariter is a rules guard for apps built with coding agents. Your agent writes the app's rulebook: each business rule in
-plain words, such as who can see whose data, who can change what and how money is counted, linked to the line of code
-that enforces it, or flagged when nothing does. The rulebook lives in your repo as `RULES.md` and `.pariter/rules.json`.
+Pariter keeps a plain-English map of who can see and change whose data in your app, each rule linked to the code that enforces it, and checks your coding agent's changes against it. Free: the map, the self-check and one proof alert by email.
 
 This plugin adds Pariter's remote MCP server (`https://pariter.ai/api/connector`) and one skill, `pariter-setup`, that
 tells Claude how to set Pariter up and how to check a change against the rules before committing it.
